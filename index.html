@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ТОП Ремонт — Ремонт квартир под ключ в Москве и МО</title>
+  <style>
+    :root {--orange:#f39c12; --dark:#2c3e50; --gray:#ecf0f1;}
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Arial',sans-serif;}
+    body{background:#fff;}
+    header{background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url('https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=1600') center/cover;height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;}
+    h1{font-size:5rem;}
+    .btn{background:var(--orange);color:#fff;padding:20px 50px;border-radius:50px;text-decoration:none;font-weight:bold;font-size:1.3rem;}
+    section{padding:100px 20px;max-width:1300px;margin:auto;}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:40px;}
+    .card{background:var(--gray);padding:40px;border-radius:15px;text-align:center;}
+    .price{color:var(--orange);font-size:2.5rem;font-weight:bold;}
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>ТОП Ремонт</h1>
+      <p>Ремонт квартир под ключ от 9 900 ₽/м²<br>Сдача точно в срок • Гарантия 3 года</p>
+      <a href="#calc" class="btn">Рассчитать стоимость за 2 минуты</a>
+    </div>
+  </header>
+
+  <section>
+    <h2 style="text-align:center;font-size:3rem;margin-bottom:60px;">Готовые пакеты</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Косметический</h3>
+        <div class="price">9 900 ₽/м²</div>
+        <p>45 дней • Поклейка обоев, ламинат, сантехника</p>
+      </div>
+      <div class="card">
+        <h3>Капитальный</h3>
+        <div class="price">14 900 ₽/м²</div>
+        <p>90 дней • Выравнивание стен, стяжка, электрика</p>
+      </div>
+      <div class="card">
+        <h3>Дизайнерский</h3>
+        <div class="price">от 24 900 ₽/м²</div>
+        <p>Дизайн-проект в подарок • Премиум материалы</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="calc" style="background:#f8f8f8;">
+    <h2 style="text-align:center;margin-bottom:40px;">Оставьте заявку — перезвоним за 5 минут</h2>
+    <form action="https://formspree.io/f/maygwyja" method="POST" style="max-width:500px;margin:auto;">
+      <input type="text" name="name" placeholder="Имя" required style="width:100%;padding:15px;margin:10px 0;border-radius:10px;border:1px solid #ddd;">
+      <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required style="width:100%;padding:15px;margin:10px 0;border-radius:10px;border:1px solid #ddd;">
+      <input type="text" name="area" placeholder="Площадь квартиры, м²" style="width:100%;padding:15px;margin:10px 0;border-radius:10px;border:1px solid #ddd;">
+      <button type="submit" class="btn" style="width:100%;padding:20px;font-size:1.3rem;">Рассчитать стоимость</button>
+    </form>
+  </section>
+</body>
+</html>
